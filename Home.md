@@ -6,7 +6,7 @@ https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Development-Tips
 
 https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Creating-a-season
 
-weekly backups
+https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Weekly-Backups
 
 handling rainouts
 
