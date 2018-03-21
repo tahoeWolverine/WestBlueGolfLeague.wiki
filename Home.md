@@ -8,6 +8,6 @@ https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Creating-a-season
 
 https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Weekly-Backups
 
-handling rainouts
+https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Handling-Rainouts
 
 handling playoffs
