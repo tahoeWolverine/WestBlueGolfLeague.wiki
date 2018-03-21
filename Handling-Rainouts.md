@@ -1,0 +1,5 @@
+Rainouts (and other round cancellations) should be handled with care when it comes to the site and the db. Make sure the decision about what week to add is finalized and courses have been worked out. If the week is being post-poned, I have found it easy to simply change the seasonIndex field of the appropriate week, and possibly each week after. Obviously, the date field should be updated appropriately. Then update courseId as needed. This should keep teamMatchups in tact.
+
+If there is a true cancellation of a week, it's likely simple enough to just delete the week. You'll want to make sure that teamMatchups and matches all are deleted as well.
+
+Once again, I generally make these changes in off hours, live-editing the prod database using MySQLWorkbench. It would certainly be safer to change locally and then restore.
