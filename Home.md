@@ -10,4 +10,4 @@ https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Weekly-Backups
 
 https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Handling-Rainouts
 
-handling playoffs
+https://github.com/tahoeWolverine/WestBlueGolfLeague/wiki/Handling-Playoffs
