@@ -1,5 +1,10 @@
 Playoffs are coded to compute their own "prediction" matches prior to the field being set, so all that is need initially is for two new weeks to be added and designate as playoff.
 
+INSERT INTO `westbluegolf`.`week` (`id`, `date`, `courseId`, `yearId`, `isBadData`, `seasonIndex`, `isPlayoff`, `pairingId`) VALUES ('371', '2018-08-20', '27', '21', '0', '15', '1', '3');
+
+INSERT INTO `westbluegolf`.`week` (`id`, `date`, `courseId`, `yearId`, `isBadData`, `seasonIndex`, `isPlayoff`, `pairingId`) VALUES ('372', '2018-08-27', '24', '21', '0', '16', '1', '1');
+
+
 Once the playoffs are set (via final week 14 points), the teamMatchups must be entered manually (matches themselves will be generated from score entry).
 
 After week 1 playoff results come in, the week 2 predictions will begin to fill out; once all results are in, another manual entry of teamMatchups will need to be made.
