@@ -1,6 +1,6 @@
 Around March/April of every year, we need to prep the site for the upcoming season. There is a captain's meeting each year where the commissioner (Pete) or a proxy will attend and receive the Mondays which are blocked off for the league, along with course assignments. From that, we can start to formulate the 14 regular season Mondays and 2 post-season rounds, along with their courses.
 
-The first task is to make sure the site is configured to recognize the latest year. At the point, that's just a hard-coded variable in GolfYear.cs; update that to the latest year and redeploy the site.
+The first task is to make sure the site is configured to recognize the latest year. At this point, that's just a hard-coded variable in GolfYear.cs; update that to the latest year and redeploy the site.
 
 The second task to to practice "Create new year" with the info we're formulating. You select the 14 Mondays (the 2 post-season rounds are added manually later in the season), then the teams playing, then paste in a list of the players (1 player per line, in groups delimited by an extra newline, each starting with the team name). Do this locally and make sure that things end up looking good. Feel free to enter some scores for week 1 to test it.
 
