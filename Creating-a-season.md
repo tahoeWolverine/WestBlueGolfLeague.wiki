@@ -13,3 +13,10 @@ Database fixes can be handled 2 ways: connecting to the live database, or fixing
 Once the year is created, the only other task before the season starts is to add new players. This is done via the add new player tool. Players can either be new or returning; generally we use returning even for players that have been out of the league for a few years to pull forward the handicap. If for some reason a returning player is awarded a fresh handicap, just use new player; name is not a unique field for players.
 
 Additionally, there may be changes to the rules and instructions page required by Pete and/or the Captains. There may also be changes to the handicap system or other things; try and stay on top of these.
+
+In 2022, we ran into a situation where week 1 needed to have a specific set of matchups. The following assisted in properly altering the teams (teammatchuptoteam data). Delete the team not playing in the week, add the team that is, and then query to confirm. This is done either once or twice per matchup depending on if either of the teams is intended to remain.
+
+DELETE FROM westbluegolf.teammatchuptoteam WHERE teamMatchupId = 1577 AND teamId = 4;
+INSERT INTO westbluegolf.teammatchuptoteam (teamMatchupId, teamId) VALUES ('1577', '30');
+
+SELECT * FROM westbluegolf.teammatchuptoteam WHERE teamMatchupId > 1570;
