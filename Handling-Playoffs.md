@@ -7,6 +7,9 @@ INSERT INTO `westbluegolf`.`week` (`id`, `date`, `courseId`, `yearId`, `isBadDat
 
 Once the playoffs are set (via final week 14 points), the teamMatchups must be entered manually (matches themselves will be generated from score entry). TeamMatchups need "consolation" "thirdplace" or "championship" in playoffType field, and matchOrder 0,1,2 to correlate to tee times. Currently, consolation goes first so is 0, and so on. teamMatchuptoteam data also needs to be entered, and this requires each team's primary id from the db. This can be found on the website url for each team page in format /Team/{teamId}. Each teammatchup id (entered previously) will have 2 records in this table, one for each teamId.
 
+Example of teamMatchupToTeam:
+INSERT INTO westbluegolf.teammatchuptoteam (teamMatchupId, teamId) VALUES ('1622', '30');
+
 After week 1 playoff results come in, the week 2 predictions will begin to fill out; once all results are in, another manual entry of teamMatchups will need to be made.
 
 Remember to backup the data before and after such operations.
