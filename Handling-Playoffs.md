@@ -8,7 +8,9 @@ INSERT INTO `westbluegolf`.`week` (`id`, `date`, `courseId`, `yearId`, `isBadDat
 Once the playoffs are set (via final week 14 points), the teamMatchups must be entered manually (matches themselves will be generated from score entry). TeamMatchups need "consolation" "thirdplace" or "championship" in playoffType field, and matchOrder 0,1,2 to correlate to tee times. Currently, consolation goes first so is 0, and so on.
 
 INSERT INTO `westbluegolf`.`teammatchup` (`id`, `playoffType`, `weekId`, `matchComplete`, `matchOrder`) VALUES ('1764', 'consolation', '484', '0', '0');
+
 INSERT INTO `westbluegolf`.`teammatchup` (`id`, `playoffType`, `weekId`, `matchComplete`, `matchOrder`) VALUES ('1765', 'thirdplace', '484', '0', '1');
+
 INSERT INTO `westbluegolf`.`teammatchup` (`id`, `playoffType`, `weekId`, `matchComplete`, `matchOrder`) VALUES ('1766', 'championship', '484', '0', '2');
 
 
